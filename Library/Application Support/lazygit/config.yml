@@ -34,5 +34,5 @@ customCommands:
     output: terminal
   - key: "9"
     description: "Open GitLab PR for current branch dynamically"
-    command: 'open "https://gitlab.softix.com/$(git ls-remote --get-url origin | sed "s/git@gitlab.softix.com://;s/.git$//")/-/merge_requests/new?merge_request[source_branch]={{.SelectedLocalBranch.Name}}&merge_request[target_branch]=develop"'
+    command: 'open "https://gitlab.com/$(git ls-remote --get-url origin | sed "s/git@gitlab.softix.com://;s/.git$//")/-/merge_requests/new?merge_request[source_branch]={{.SelectedLocalBranch.Name}}&merge_request[target_branch]=develop"'
     context: "localBranches"
