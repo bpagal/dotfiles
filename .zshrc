@@ -49,3 +49,7 @@ export PATH="$HOME/bin:$PATH"
 
 # global shell scripts
 alias zad="zad.sh"
+
+[[ -f ~/.secrets.zsh ]] && source ~/.secrets.zsh
+export PW_CHROMIUM_CHANNEL="chrome"
+
