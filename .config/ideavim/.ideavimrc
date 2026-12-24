@@ -1,0 +1,8 @@
+" iq / aq / ib / ab text objects
+set mini-ai
+
+" share the system clipboard with y and p
+set clipboard^=unnamedplus,unnamed
+
+nnoremap <C-d> <C-d>zz
+nnoremap <C-u> <C-u>zz
